@@ -1,5 +1,7 @@
 ## Stylesheet Properties
 
+Those are the properties you can set when creating your StyleSheet.
+
 ### Background
 
 | Property                  | Type    |
@@ -28,6 +30,8 @@
 | `Text_Color`   | RGBA      |
 
 ## States
+
+Next are the states a widget can be in. When creating your style sheet, leaving the state input blank acts on the idle state of the widget.
 
 - `Hovered`
 - `TextEditing`
