@@ -40,8 +40,6 @@ Those are the properties you can set when creating your StyleSheet.
 | `Panel_Stroke_Paint`   | SkiaPaint |
 | `Panel_Stroke_Color`   | RGBA      |
 
-Panel_Fill_Enabled
-
 ## States
 
 Next are the states a widget can be in. When creating your style sheet, leaving the state input blank acts on the idle state of the widget.
