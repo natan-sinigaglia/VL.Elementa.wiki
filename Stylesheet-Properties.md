@@ -29,6 +29,19 @@ Those are the properties you can set when creating your StyleSheet.
 | `Text_Paint`   | SkiaPaint |
 | `Text_Color`   | RGBA      |
 
+### Panels
+
+| Property               | Type      |
+|------------------------|-----------|
+| `Panel_Fill_Enabled`   | Boolean   |
+| `Panel_Fill_Paint`     | SkiaPaint |
+| `Panel_Fill_Color`     | RGBA      |
+| `Panel_Stroke_Enabled` | Boolean   |
+| `Panel_Stroke_Paint`   | SkiaPaint |
+| `Panel_Stroke_Color`   | RGBA      |
+
+Panel_Fill_Enabled
+
 ## States
 
 Next are the states a widget can be in. When creating your style sheet, leaving the state input blank acts on the idle state of the widget.
