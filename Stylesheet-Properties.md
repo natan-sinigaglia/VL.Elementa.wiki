@@ -8,6 +8,7 @@ Those are the properties you can set when creating your StyleSheet.
 |---------------------------|---------|
 | `Background_Fill_Enabled`   | Boolean |
 | `Background_Fill_Color`     | RGBA    |
+| `Background_Fill_Paint`     | SkiaPaint    |
 | `Background_Stroke_Enabled` | Boolean |
 | `Background_Stroke_Color`   | RGBA    |
 
