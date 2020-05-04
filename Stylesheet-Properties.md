@@ -18,6 +18,7 @@ Those are the properties you can set when creating your StyleSheet.
 |----------------------------|---------|
 | `Foreground_Fill_Enabled`    | Boolean |
 | `Foreground_Fill_Color`      | RGBA    |
+| `Foreground_Fill_Paint`      | SkiaPaint    |
 | `Foreground_Highlight_Color` | RGBA    |
 | `Foreground_Stroke_Enabled`  | Boolean |
 | `Foreground_Stroke_Color`    | RGBA    |
