@@ -40,6 +40,19 @@ Those are the properties you can set when creating your StyleSheet.
 | `Panel_Stroke_Paint`   | SkiaPaint |
 | `Panel_Stroke_Color`   | RGBA      |
 
+### Tooltips
+
+| Property                 | Type      |
+|--------------------------|-----------|
+| `Tooltip_Fill_Enabled`   | Boolean   |
+| `Tooltip_Fill_Paint`     | SkiaPaint |
+| `Tooltip_Fill_Color`     | RGBA      |
+| `Tooltip_Stroke_Enabled` | Boolean   |
+| `Tooltip_Stroke_Paint`   | SkiaPaint |
+| `Tooltip_Stroke_Color`   | RGBA      |
+| `Tooltip_Text_Paint`     | SkiaPaint |
+| `Tooltip_Text_Color`     | RGBA      |
+
 ## States
 
 Next are the states a widget can be in. When creating your style sheet, leaving the state input blank acts on the idle state of the widget.
