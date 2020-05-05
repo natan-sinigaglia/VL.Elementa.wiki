@@ -82,5 +82,4 @@ Those are Elementa's built-in classes you can target when composing your StyleSh
 - `Segment`
 - `Text`
 - `TextWithBackground`
-- `Panel`
 - `Tooltip`
