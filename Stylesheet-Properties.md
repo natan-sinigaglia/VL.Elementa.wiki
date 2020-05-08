@@ -31,17 +31,6 @@ Those are the properties you can set when creating your StyleSheet.
 | `Text_Paint`   | SkiaPaint |
 | `Text_Color`   | RGBA      |
 
-### Panels
-
-| Property               | Type      |
-|------------------------|-----------|
-| `Panel_Fill_Enabled`   | Boolean   |
-| `Panel_Fill_Paint`     | SkiaPaint |
-| `Panel_Fill_Color`     | RGBA      |
-| `Panel_Stroke_Enabled` | Boolean   |
-| `Panel_Stroke_Paint`   | SkiaPaint |
-| `Panel_Stroke_Color`   | RGBA      |
-
 ## States
 
 Next are the states a widget can be in. When creating your style sheet, leaving the state input blank acts on the idle state of the widget.
@@ -50,10 +39,11 @@ Next are the states a widget can be in. When creating your style sheet, leaving 
 - `TextEditing`
 - `Selected`
 
-## Classes
+## Elements
 
-Those are Elementa's built-in classes you can target when composing your StyleSheet
+Those are Elementa's built-in elements you can target when composing your StyleSheet
 
+- `div` (All the Layout nodes)
 - `Toggle`
 - `Bang`
 - `Press`
@@ -83,3 +73,10 @@ Those are Elementa's built-in classes you can target when composing your StyleSh
 - `Text`
 - `TextWithBackground`
 - `Tooltip`
+
+## Classes
+
+- `Stack`
+- `StackX`
+- `StackY`
+- ...
