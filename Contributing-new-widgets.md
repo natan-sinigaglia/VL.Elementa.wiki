@@ -30,7 +30,7 @@ First, start peeking inside one of the already existing widgets (say, the Slider
 
 ## Documentation
 
-In order for others to see and understand how your widget works, please 
+In order for others to see and understand how your widget works, please read on.
 
 ### Pins and node descriptions
 
@@ -73,7 +73,7 @@ Each widget has its own little help patch, showing it in action in the most simp
 
 ### The Widget in Actions patch
 
-Elementa provides a help patch where all widgets in use, allowing newcomers to quickly get a glimpse of what the library has to offer. This widget is called `Reference Widgets in action.vl`, and is located in [`📂help/Overview`](https://github.com/vvvv-dottore/VL.Elementa/tree/master/help/Overview).
+Elementa provides a help patch where all widgets are in use, allowing newcomers to quickly get a glimpse of what the library has to offer. This patch is called `Reference Widgets in action.vl`, and is located in [`📂help/Overview`](https://github.com/vvvv-dottore/VL.Elementa/tree/master/help/Overview).
 
 Please edit this patch by adding your own widget in it!
 
